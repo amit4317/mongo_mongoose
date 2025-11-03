@@ -1,0 +1,10 @@
+{
+    "files.exclude": {
+        "**/node_modules": true
+    },
+    "editor.mouseWheelZoom": false,
+    "editor.tokenColorCustomizations": {
+        "comments": "",
+        "textMateRules": []
+    }
+}
